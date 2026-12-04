@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2023 Patrik Karlström.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -15,7 +15,6 @@
  */
 package se.trixon.almond.util;
 
-import java.awt.Desktop;
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
@@ -24,6 +23,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.LinkedHashMap;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import org.apache.commons.lang3.SystemUtils;
 
 /**
  *
@@ -52,8 +52,20 @@ public class MailHelper {
     }
 
     public static void mail(URI mailToURI) {
+        if (mailToURI == null) {
+            return;
+        }
+
         try {
-            Desktop.getDesktop().mail(mailToURI);
+            ProcessBuilder pb;
+            if (SystemUtils.IS_OS_WINDOWS) {
+                pb = new ProcessBuilder("rundll32", "url.dll,FileProtocolHandler", mailToURI.toString());
+            } else if (SystemUtils.IS_OS_MAC) {
+                pb = new ProcessBuilder("open", mailToURI.toString());
+            } else {
+                pb = new ProcessBuilder("xdg-open", mailToURI.toString());
+            }
+            pb.start();
         } catch (IOException ex) {
             Logger.getLogger(MailHelper.class.getName()).log(Level.SEVERE, null, ex);
         }

@@ -15,7 +15,6 @@
  */
 package se.trixon.almond.swingfx;
 
-import javafx.scene.paint.Color;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_3;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_4;
 
@@ -25,7 +24,7 @@ import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_4;
  */
 public class SwingFxHelper {
 
-    public static java.awt.Color colorToAwtColor(Color color) {
+    public static java.awt.Color colorToAwtColor(javafx.scene.paint.Color color) {
         if (color == null) {
             return java.awt.Color.BLACK;
         } else {
@@ -37,7 +36,16 @@ public class SwingFxHelper {
         }
     }
 
-    public static java.awt.Color colorToColor(Color color) {
+    public static javafx.scene.paint.Color colorToColor(java.awt.Color awtColor) {
+        return new javafx.scene.paint.Color(
+                awtColor.getRed() / 255.0,
+                awtColor.getGreen() / 255.0,
+                awtColor.getBlue() / 255.0,
+                awtColor.getAlpha() / 255.0
+        );
+    }
+
+    public static java.awt.Color colorToColor(javafx.scene.paint.Color color) {
         if (color == null) {
             return java.awt.Color.BLACK;
         } else {

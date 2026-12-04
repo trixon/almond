@@ -19,7 +19,7 @@ import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 import javax.swing.JPanel;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.util.swing.SwingHelper;
 import se.trixon.almond.util.swing.dialogs.about.AboutPanel.TabComponentListener;
 
 /**
@@ -76,7 +76,7 @@ public abstract class BaseListTab extends JPanel implements TabComponentListener
     }// </editor-fold>//GEN-END:initComponents
 
     private void menuItemActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuItemActionPerformed
-        SystemHelper.copyToClipboard(editorPane.getText());
+        SwingHelper.copyToClipboard(editorPane.getText());
     }//GEN-LAST:event_menuItemActionPerformed
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

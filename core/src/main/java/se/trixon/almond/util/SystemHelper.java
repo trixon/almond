@@ -15,15 +15,10 @@
  */
 package se.trixon.almond.util;
 
-import java.awt.Desktop;
-import java.awt.Toolkit;
-import java.awt.datatransfer.StringSelection;
-import java.awt.event.InputEvent;
 import java.io.File;
 import java.io.IOException;
 import java.net.InetAddress;
 import java.net.MalformedURLException;
-import java.net.URI;
 import java.net.URISyntaxException;
 import java.net.URL;
 import java.net.URLClassLoader;
@@ -37,7 +32,6 @@ import java.util.Scanner;
 import java.util.function.Consumer;
 import java.util.logging.Level;
 import java.util.logging.Logger;
-import javax.swing.ImageIcon;
 import org.apache.commons.io.FilenameUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.SystemUtils;
@@ -53,13 +47,13 @@ public class SystemHelper {
     private static Consumer<String> sDesktopBrowser;
 
     static {
-        sDesktopBrowser = url -> new Thread(() -> {
+        sDesktopBrowser = url -> Thread.ofVirtual().start(() -> {
             try {
-                Desktop.getDesktop().browse(new URI(url));
-            } catch (URISyntaxException | IOException ex) {
+                osOpen(url);
+            } catch (IOException ex) {
                 LOGGER.log(Level.SEVERE, null, ex);
             }
-        }).start();
+        });
 
         //TODO Fix this for NBP & FX
         var sizeString = "12";
@@ -89,36 +83,29 @@ public class SystemHelper {
         return System.currentTimeMillis() - millisec;
     }
 
-    public static void copyToClipboard(String string) {
-        Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new StringSelection(string), null);
-    }
-
     public static void desktopBrowse(String url) {
         sDesktopBrowser.accept(url);
     }
 
     public static void desktopOpen(File file) {
-        new Thread(() -> {
+        Thread.ofVirtual().start(() -> {
             try {
-                Desktop.getDesktop().open(file);
+                osOpen(file.getAbsolutePath());
             } catch (IOException ex) {
                 LOGGER.log(Level.SEVERE, null, ex);
             }
-        }).start();
+        });
     }
 
     public static void desktopOpenOrElseParent(File file) {
-        new Thread(() -> {
+        Thread.ofVirtual().start(() -> {
+            var target = file.exists() ? file : file.getParentFile();
             try {
-                Desktop.getDesktop().open(file);
-            } catch (IllegalArgumentException | IOException e1) {
-                try {
-                    Desktop.getDesktop().open(file.getParentFile());
-                } catch (IllegalArgumentException | IOException e2) {
-                    LOGGER.log(Level.SEVERE, null, e2);
-                }
+                osOpen(target.getAbsolutePath());
+            } catch (IOException ex) {
+                System.getLogger(SystemHelper.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
             }
-        }).start();
+        });
     }
 
     public static void enableRmiServer() {
@@ -149,18 +136,6 @@ public class SystemHelper {
         }
 
         return resourceBundle;
-    }
-
-    public static int getCommandMask() {
-        int code;
-
-        if (SystemUtils.IS_OS_MAC) {
-            code = InputEvent.META_DOWN_MASK;
-        } else {
-            code = InputEvent.CTRL_DOWN_MASK;
-        }
-
-        return code;
     }
 
     public static String getHostname() {
@@ -224,18 +199,6 @@ public class SystemHelper {
 
     public static String getPackageAsPath(Class clazz) {
         return clazz.getPackage().getName().replace(".", "/") + "/";
-    }
-
-    public static ImageIcon getResourceAsImageIcon(Class cls, String name) {
-        ImageIcon imageIcon = null;
-        try {
-            String path = "/%s%s".formatted(getPackageAsPath(cls), name);
-            imageIcon = new ImageIcon(cls.getResource(path));
-        } catch (Exception e) {
-            System.err.println(e.getMessage());
-        }
-
-        return imageIcon;
     }
 
     public static String getResourceAsString(Class cls, String name) {
@@ -392,5 +355,17 @@ public class SystemHelper {
     public static void setMacApplicationName(String name) {
         System.setProperty("com.apple.mrj.application.apple.menu.about.name", name);
         System.setProperty("apple.awt.application.name", name);
+    }
+
+    private static void osOpen(String target) throws IOException {
+        ProcessBuilder pb;
+        if (SystemUtils.IS_OS_WINDOWS) {
+            pb = new ProcessBuilder("rundll32", "url.dll,FileProtocolHandler", target);
+        } else if (SystemUtils.IS_OS_MAC) {
+            pb = new ProcessBuilder("open", target);
+        } else {
+            pb = new ProcessBuilder("xdg-open", target);
+        }
+        pb.start();
     }
 }

@@ -22,7 +22,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
-import javax.swing.SortOrder;
 
 /**
  *
@@ -116,5 +115,11 @@ public class CollectionHelper {
         }
 
         return result;
+    }
+
+    public enum SortOrder {
+        ASCENDING,
+        DESCENDING,
+        UNSORTED
     }
 }

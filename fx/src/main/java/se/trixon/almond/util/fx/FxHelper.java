@@ -48,6 +48,8 @@ import javafx.scene.control.ToolBar;
 import javafx.scene.control.Tooltip;
 import javafx.scene.control.skin.ListViewSkin;
 import javafx.scene.control.skin.VirtualFlow;
+import javafx.scene.input.Clipboard;
+import javafx.scene.input.ClipboardContent;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyCodeCombination;
 import javafx.scene.input.KeyCombination;
@@ -251,6 +253,12 @@ public class FxHelper {
 
     public static String colorToString(Color color) {
         return "#" + colorToHex(color);
+    }
+
+    public static void copyToClipboard(String string) {
+        var content = new ClipboardContent();
+        content.putString(string);
+        Clipboard.getSystemClipboard().setContent(content);
     }
 
     public static Background createBackground(Color color) {

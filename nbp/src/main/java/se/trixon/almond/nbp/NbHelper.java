@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.nbp;
 
+import java.awt.Color;
 import java.lang.reflect.InvocationTargetException;
 import java.util.Optional;
 import java.util.prefs.BackingStoreException;
@@ -28,10 +29,8 @@ import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
 import org.openide.windows.IOProvider;
 import se.trixon.almond.nbp.output.OutputLineMode;
-import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.PrefsHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.icons.material.swing.MaterialIcon;
 
 /**
  *
@@ -90,14 +89,9 @@ public class NbHelper {
 
     public static void initNightModeIfNeeded() {
         if (isNightMode()) {
-            FxHelper.setDarkThemeEnabled(true);
-            var color = FxHelper.getFillColorForDarkTheme();
-            MaterialIcon.setDefaultColor(color);
-            se.trixon.almond.util.icons.material.swing.MaterialIcon.setDefaultColor(SwingFxHelper.colorToColor(color));
-
+            MaterialIcon.setDefaultColor(Color.LIGHT_GRAY);
             OutputLineMode.setNightMode(true);
         }
-
     }
 
     public static Optional<Boolean> isGui() {

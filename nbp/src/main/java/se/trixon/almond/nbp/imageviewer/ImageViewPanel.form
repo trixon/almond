@@ -143,7 +143,6 @@
       <SubComponents>
         <Container class="javax.swing.JToolBar" name="toolBar">
           <Properties>
-            <Property name="floatable" type="boolean" value="false"/>
             <Property name="borderPainted" type="boolean" value="false"/>
           </Properties>
           <Constraints>

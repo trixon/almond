@@ -24,7 +24,9 @@ import java.awt.Font;
 import java.awt.GraphicsEnvironment;
 import java.awt.Insets;
 import java.awt.Robot;
+import java.awt.Toolkit;
 import java.awt.Window;
+import java.awt.datatransfer.StringSelection;
 import java.awt.event.InputEvent;
 import java.util.Arrays;
 import java.util.Enumeration;
@@ -36,12 +38,15 @@ import javax.swing.AbstractButton;
 import javax.swing.ButtonGroup;
 import javax.swing.ComboBoxModel;
 import javax.swing.DefaultComboBoxModel;
+import javax.swing.ImageIcon;
 import javax.swing.JFrame;
 import javax.swing.JMenu;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 import org.apache.commons.lang3.ArrayUtils;
+import org.apache.commons.lang3.SystemUtils;
 import se.trixon.almond.util.PrefsHelper;
+import static se.trixon.almond.util.SystemHelper.getPackageAsPath;
 
 /**
  *
@@ -99,15 +104,6 @@ public class SwingHelper {
         }
     }
 
-    public static javafx.scene.paint.Color colorToColor(java.awt.Color awtColor) {
-        return new javafx.scene.paint.Color(
-                awtColor.getRed() / 255.0,
-                awtColor.getGreen() / 255.0,
-                awtColor.getBlue() / 255.0,
-                awtColor.getAlpha() / 255.0
-        );
-    }
-
     public static String comboBoxModelToString(ComboBoxModel model) {
         StringBuilder builder = new StringBuilder();
         for (int i = 0; i < model.getSize(); i++) {
@@ -118,6 +114,10 @@ public class SwingHelper {
         }
 
         return builder.toString();
+    }
+
+    public static void copyToClipboard(String string) {
+        Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new StringSelection(string), null);
     }
 
     public static void enableComponents(Container container, boolean enable, Component... excludedComponents) {
@@ -164,6 +164,18 @@ public class SwingHelper {
         }
     }
 
+    public static int getCommandMask() {
+        int code;
+
+        if (SystemUtils.IS_OS_MAC) {
+            code = InputEvent.META_DOWN_MASK;
+        } else {
+            code = InputEvent.CTRL_DOWN_MASK;
+        }
+
+        return code;
+    }
+
     public static String getLookAndFeelClassName(String name) {
         String lookAndFeelClassName = UIManager.getSystemLookAndFeelClassName();
         for (UIManager.LookAndFeelInfo info : UIManager.getInstalledLookAndFeels()) {
@@ -200,6 +212,18 @@ public class SwingHelper {
         Arrays.sort(names);
 
         return names;
+    }
+
+    public static ImageIcon getResourceAsImageIcon(Class cls, String name) {
+        ImageIcon imageIcon = null;
+        try {
+            String path = "/%s%s".formatted(getPackageAsPath(cls), name);
+            imageIcon = new ImageIcon(cls.getResource(path));
+        } catch (Exception e) {
+            System.err.println(e.getMessage());
+        }
+
+        return imageIcon;
     }
 
     public static AbstractButton getSelectedButton(ButtonGroup buttonGroup) {

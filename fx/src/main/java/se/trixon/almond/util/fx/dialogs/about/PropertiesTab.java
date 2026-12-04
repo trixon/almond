@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2023 Patrik Karlström.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -28,7 +28,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import org.apache.commons.lang3.StringUtils;
 import se.trixon.almond.util.AboutModel;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.util.fx.FxHelper;
 
 /**
  *
@@ -78,7 +78,7 @@ public class PropertiesTab extends Tab implements AboutPane.ResetableTab {
                 builder.append(StringUtils.rightPad(p.getKey(), mMaxKeyLength + 2)).append(p.getVal()).append("\n");
             });
 
-            SystemHelper.copyToClipboard(builder.toString());
+            FxHelper.copyToClipboard(builder.toString());
 
         });
         mContextMenu.getItems().add(copyMenuItem);

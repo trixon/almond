@@ -1,4 +1,4 @@
-/* 
+/*
  * Copyright 2023 Patrik Karlström.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
@@ -19,7 +19,6 @@ import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
 import se.trixon.almond.nbp.NbHelper;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.SystemInformation;
 import se.trixon.almond.util.swing.LogPanel;
 import se.trixon.almond.util.swing.SwingHelper;
@@ -53,7 +52,7 @@ public class NbSystemInformation {
                 Dict.CLOSE.toString());
 
         if (Dict.COPY.toString() == DialogDisplayer.getDefault().notify(d)) {
-            SystemHelper.copyToClipboard(logPanel.getText());
+            SwingHelper.copyToClipboard(logPanel.getText());
         }
     }
 }

@@ -17,13 +17,11 @@ package se.trixon.almond.nbp.about;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
-import javafx.application.Platform;
 import javax.swing.BorderFactory;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
-import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.nbp.dialogs.NbAboutFx;
+import org.openide.util.Lookup;
 import se.trixon.almond.util.AboutModel;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.swing.dialogs.about.AboutPanel;
@@ -35,30 +33,21 @@ import se.trixon.almond.util.swing.dialogs.about.AboutPanel;
 public final class AboutAction implements ActionListener {
 
     private static AboutModel sAboutModel;
-    private static boolean sFx;
 
     public static void setAboutModel(AboutModel aboutModel) {
         sAboutModel = aboutModel;
     }
 
-    public static void setFx(boolean fx) {
-        sFx = fx;
-    }
-
     @Override
     public void actionPerformed(ActionEvent e) {
-        if (sFx) {
-            Platform.runLater(() -> {
-                Almond.activateWindow(false);
-                NbAboutFx nbAboutFx = new NbAboutFx(sAboutModel);
-                nbAboutFx.display();
-                Almond.activateWindow(true);
-            });
+        var customDisplayer = Lookup.getDefault().lookup(AboutDisplayer.class);
+        if (customDisplayer != null) {
+            customDisplayer.display(sAboutModel);
         } else {
-            AboutPanel aboutPanel = new AboutPanel(sAboutModel);
+            var aboutPanel = new AboutPanel(sAboutModel);
             aboutPanel.setBorder(BorderFactory.createEmptyBorder(16, 16, 0, 16));
 
-            DialogDescriptor dialogDescriptor = new DialogDescriptor(
+            var dialogDescriptor = new DialogDescriptor(
                     aboutPanel,
                     Dict.ABOUT_S.toString().formatted(sAboutModel.getAppName()),
                     false,

@@ -35,10 +35,6 @@ public class SystemInformation {
         System.out.println(si.generateSystemInformation());
     }
 
-    public void copy() {
-        SystemHelper.copyToClipboard(mData);
-    }
-
     public String generateSystemInformation() {
         var systemInfo = new SystemInfo();
         var hw = systemInfo.getHardware();
