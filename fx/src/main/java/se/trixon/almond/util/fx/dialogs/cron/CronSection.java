@@ -33,9 +33,9 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
 import org.apache.commons.lang3.ArrayUtils;
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.ArrayHelper;
+import se.trixon.almond.core.ArrayHelper;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
+import se.trixon.almond.core.StringHelper;
 import se.trixon.almond.util.fx.FxHelper;
 
 /**

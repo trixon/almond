@@ -18,7 +18,7 @@ package se.trixon.almond.util.fx.dialogs.about;
 import javafx.scene.control.Tab;
 import javafx.scene.control.TextArea;
 import se.trixon.almond.util.fx.dialogs.about.AboutPane.ResetableTab;
-import se.trixon.almond.util.AboutModel;
+import se.trixon.almond.core.AboutModel;
 
 /**
  *

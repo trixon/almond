@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.core.SystemHelper;
 import java.awt.image.BufferedImage;
 import javafx.embed.swing.SwingFXUtils;
 import javafx.scene.image.Image;

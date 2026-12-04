@@ -15,6 +15,8 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.core.SnapHelper;
 import java.io.IOException;
 import java.util.logging.Level;
 import java.util.logging.Logger;

@@ -20,8 +20,8 @@ import java.net.URISyntaxException;
 import javafx.scene.Node;
 import javafx.scene.control.Hyperlink;
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.util.MailHelper;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.MailHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

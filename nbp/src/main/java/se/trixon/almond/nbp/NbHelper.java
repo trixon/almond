@@ -29,7 +29,7 @@ import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
 import org.openide.windows.IOProvider;
 import se.trixon.almond.nbp.output.OutputLineMode;
-import se.trixon.almond.util.PrefsHelper;
+import se.trixon.almond.core.PrefsHelper;
 import se.trixon.almond.util.icons.material.swing.MaterialIcon;
 
 /**

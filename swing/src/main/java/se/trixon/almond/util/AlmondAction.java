@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.core.AlmondGui;
 import javax.swing.AbstractAction;
 import javax.swing.Action;
 import javax.swing.Icon;

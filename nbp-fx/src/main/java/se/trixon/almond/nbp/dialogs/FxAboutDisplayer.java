@@ -19,7 +19,7 @@ import javafx.application.Platform;
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.about.AboutDisplayer;
-import se.trixon.almond.util.AboutModel;
+import se.trixon.almond.core.AboutModel;
 
 /**
  *

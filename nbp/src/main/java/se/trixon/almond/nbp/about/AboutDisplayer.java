@@ -15,7 +15,7 @@
  */
 package se.trixon.almond.nbp.about;
 
-import se.trixon.almond.util.AboutModel;
+import se.trixon.almond.core.AboutModel;
 
 /**
  *

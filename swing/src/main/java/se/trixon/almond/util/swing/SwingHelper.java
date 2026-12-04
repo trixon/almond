@@ -45,8 +45,8 @@ import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 import org.apache.commons.lang3.ArrayUtils;
 import org.apache.commons.lang3.SystemUtils;
-import se.trixon.almond.util.PrefsHelper;
-import static se.trixon.almond.util.SystemHelper.getPackageAsPath;
+import se.trixon.almond.core.PrefsHelper;
+import static se.trixon.almond.core.SystemHelper.getPackageAsPath;
 
 /**
  *

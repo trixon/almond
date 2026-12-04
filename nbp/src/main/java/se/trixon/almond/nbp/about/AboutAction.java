@@ -22,7 +22,7 @@ import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.AboutModel;
+import se.trixon.almond.core.AboutModel;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.swing.dialogs.about.AboutPanel;
 

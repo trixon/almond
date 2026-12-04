@@ -27,9 +27,9 @@ import java.net.URISyntaxException;
 import javax.swing.Icon;
 import javax.swing.JLabel;
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.util.MailHelper;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.Xlog;
+import se.trixon.almond.core.MailHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.core.Xlog;
 
 public class UriLabel extends JLabel {
 

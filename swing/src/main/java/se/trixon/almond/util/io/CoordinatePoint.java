@@ -16,7 +16,7 @@
 package se.trixon.almond.util.io;
 
 import java.util.Locale;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.core.MathHelper;
 
 /**
  *

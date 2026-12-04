@@ -22,7 +22,7 @@ import javax.swing.ImageIcon;
  *
  * @author Patrik Karlström
  */
-public class AboutModel extends se.trixon.almond.util.AboutModel {
+public class AboutModel extends se.trixon.almond.core.AboutModel {
 
     private ImageIcon mImageIcon = null;
 

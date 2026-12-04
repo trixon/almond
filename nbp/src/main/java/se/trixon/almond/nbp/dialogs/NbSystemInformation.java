@@ -19,7 +19,7 @@ import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
 import se.trixon.almond.nbp.NbHelper;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemInformation;
+import se.trixon.almond.core.SystemInformation;
 import se.trixon.almond.util.swing.LogPanel;
 import se.trixon.almond.util.swing.SwingHelper;
 

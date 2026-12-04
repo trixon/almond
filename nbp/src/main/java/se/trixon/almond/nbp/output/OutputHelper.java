@@ -26,7 +26,7 @@ import org.openide.windows.IOColorLines;
 import org.openide.windows.InputOutput;
 import se.trixon.almond.nbp.NbHelper;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.TimeHelper;
+import se.trixon.almond.core.TimeHelper;
 
 /**
  *

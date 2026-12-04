@@ -19,7 +19,7 @@ import javafx.scene.Node;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.Tab;
 import org.apache.commons.lang3.ObjectUtils;
-import se.trixon.almond.util.GlobalState;
+import se.trixon.almond.core.GlobalState;
 
 /**
  *

@@ -75,7 +75,7 @@ import org.controlsfx.control.NotificationPane;
 import org.controlsfx.control.action.Action;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_3;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_4;
-import se.trixon.almond.util.PrefsHelper;
+import se.trixon.almond.core.PrefsHelper;
 import se.trixon.almond.util.fx.session.CheckModelSession;
 import se.trixon.almond.util.icons.material.fx.MaterialIcon;
 

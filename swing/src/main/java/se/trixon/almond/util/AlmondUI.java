@@ -15,6 +15,8 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.core.Xlog;
+import se.trixon.almond.core.AlmondGui;
 import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.util.ArrayList;

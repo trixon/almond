@@ -23,9 +23,9 @@ import javax.swing.event.ChangeEvent;
 import javax.swing.event.ListSelectionEvent;
 import org.apache.commons.lang3.ArrayUtils;
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.ArrayHelper;
+import se.trixon.almond.core.ArrayHelper;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
+import se.trixon.almond.core.StringHelper;
 
 /**
  *

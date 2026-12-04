@@ -16,7 +16,7 @@
 package se.trixon.almond.util.swing.dialogs.about;
 
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.AboutModel;
+import se.trixon.almond.core.AboutModel;
 
 /**
  *

@@ -20,8 +20,8 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 import org.openide.NotifyDescriptor;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SnapHelper;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SnapHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -28,8 +28,8 @@ import javax.swing.Icon;
 import javax.swing.JLabel;
 import org.apache.commons.lang3.Strings;
 import se.trixon.almond.nbp.NbLog;
-import se.trixon.almond.util.MailHelper;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.MailHelper;
+import se.trixon.almond.core.SystemHelper;
 
 public class UriLabel extends JLabel {
 

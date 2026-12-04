@@ -21,7 +21,7 @@ import javafx.beans.property.SimpleObjectProperty;
 import javafx.beans.property.SimpleStringProperty;
 import org.apache.commons.lang3.ObjectUtils;
 import org.controlsfx.control.RangeSlider;
-import se.trixon.almond.util.DateHelper;
+import se.trixon.almond.core.DateHelper;
 
 /**
  *

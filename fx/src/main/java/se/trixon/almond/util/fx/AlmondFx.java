@@ -19,7 +19,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.prefs.BackingStoreException;
 import javafx.stage.Stage;
-import se.trixon.almond.util.AlmondGui;
+import se.trixon.almond.core.AlmondGui;
 
 /**
  *
