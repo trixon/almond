@@ -17,7 +17,7 @@ package se.trixon.almond.core;
 
 import java.util.Locale;
 import java.util.ResourceBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

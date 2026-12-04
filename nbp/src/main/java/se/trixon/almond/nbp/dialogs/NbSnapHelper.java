@@ -19,7 +19,7 @@ import java.io.IOException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import org.openide.NotifyDescriptor;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.SnapHelper;
 import se.trixon.almond.core.SystemHelper;
 

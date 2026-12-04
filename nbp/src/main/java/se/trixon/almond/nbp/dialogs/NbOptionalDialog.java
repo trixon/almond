@@ -24,7 +24,7 @@ import javax.swing.JCheckBox;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.OptionsBase;
 
 /**

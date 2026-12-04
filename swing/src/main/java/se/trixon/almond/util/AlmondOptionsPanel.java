@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.assets.dictionaries.Dict;
 import java.awt.Component;
 import java.awt.event.ActionEvent;
 import javax.swing.AbstractAction;

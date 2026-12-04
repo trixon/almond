@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.core.SnapHelper;
 import java.io.IOException;

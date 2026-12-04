@@ -20,7 +20,7 @@ import java.util.Optional;
 import javafx.beans.value.ObservableValue;
 import org.apache.commons.lang3.StringUtils;
 import org.controlsfx.control.PropertySheet;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

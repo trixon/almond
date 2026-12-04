@@ -18,7 +18,7 @@ package se.trixon.almond.util.swing.dialogs.cron;
 import java.util.ArrayList;
 import java.util.ResourceBundle;
 import javax.swing.DefaultComboBoxModel;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.util.swing.dialogs.NotificationLine;
 

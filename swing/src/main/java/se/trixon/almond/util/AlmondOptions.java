@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util;
 
+import se.trixon.almond.assets.dictionaries.Dict;
 import java.awt.Color;
 import java.util.logging.Level;
 import java.util.logging.Logger;

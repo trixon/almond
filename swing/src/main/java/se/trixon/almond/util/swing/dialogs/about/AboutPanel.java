@@ -24,7 +24,7 @@ import javax.swing.ImageIcon;
 import javax.swing.JOptionPane;
 import se.trixon.almond.core.AboutModel;
 import se.trixon.almond.util.AlmondAction;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.util.Scaler;
 import se.trixon.almond.util.swing.SwingHelper;
 

@@ -15,7 +15,7 @@
  */
 package se.trixon.almond.util.swing.dialogs.cron;
 
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

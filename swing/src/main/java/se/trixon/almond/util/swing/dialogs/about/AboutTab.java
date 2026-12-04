@@ -16,7 +16,7 @@
 package se.trixon.almond.util.swing.dialogs.about;
 
 import se.trixon.almond.core.AboutModel;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

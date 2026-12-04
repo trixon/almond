@@ -25,7 +25,7 @@ import org.openide.util.Exceptions;
 import org.openide.windows.IOColorLines;
 import org.openide.windows.InputOutput;
 import se.trixon.almond.nbp.NbHelper;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.TimeHelper;
 
 /**

@@ -16,7 +16,7 @@
 package se.trixon.almond.util.fx.dialogs.about;
 
 import org.apache.commons.lang3.StringUtils;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.AboutModel;
 
 /**
