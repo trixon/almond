@@ -4,15 +4,17 @@
     <parent>
         <groupId>se.trixon.netbeans-platform</groupId>
         <artifactId>parent</artifactId>
-        <version>31</version>
+        <version>32</version>
     </parent>
 
     <groupId>se.trixon.almond</groupId>
     <artifactId>almond-parent</artifactId>
-    <version>25.0.0-SNAPSHOT</version>
+    <version>5.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>almond-parent</name>
+    <description>A modular Java library of reusable core utilities, Swing and JavaFX components, and Apache NetBeans Platform integrations.</description>
+
     <url>https://github.com/trixon/almond</url>
 
     <scm>
@@ -21,15 +23,139 @@
         <developerConnection>scm:git:git@github.com:trixon/almond.git</developerConnection>
     </scm>
 
-    <build>
-        <extensions>
-            <extension>
-                <groupId>org.apache.maven.wagon</groupId>
-                <artifactId>wagon-ftp</artifactId>
-                <version>3.5.3</version>
-            </extension>
-        </extensions>
+    <modules>
+        <module>assets-dictionaries</module>
+        <module>assets-graphics</module>
+        <module>core</module>
+        <module>swing</module>
+        <module>fx</module>
+        <module>swingfx</module>
+        <module>nbp-core</module>
+        <module>nbp</module>
+        <module>nbp-actions</module>
+        <module>nbp-actions-osx</module>
+        <module>nbp-fx</module>
+        <module>util</module>
+    </modules>
 
+    <properties>
+        <netbeans.hint.license>apache20</netbeans.hint.license>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.controlsfx</groupId>
+                <artifactId>controlsfx</artifactId>
+                <version>11.2.7</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-util</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-assets-dictionaries</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-assets-graphics</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-fx</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-swing</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-swingfx</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-nbp</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-nbp-actions</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-nbp-actions-osx</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-nbp-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>se.trixon.almond</groupId>
+                <artifactId>almond-nbp-fx</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.google.code.gson</groupId>
+                <artifactId>gson</artifactId>
+                <version>2.15.0</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.fasterxml.jackson.core</groupId>
+                <artifactId>jackson-databind</artifactId>
+                <version>2.23.0</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.fasterxml.jackson.core</groupId>
+                <artifactId>jackson-annotations</artifactId>
+                <version>2.23</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-lang3</artifactId>
+                <version>3.22.0</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>commons-io</groupId>
+                <artifactId>commons-io</artifactId>
+                <version>2.22.0</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-csv</artifactId>
+                <version>1.14.1</version>
+                <scope>provided</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-text</artifactId>
+                <version>1.15.0</version>
+                <scope>provided</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -37,6 +163,7 @@
                 <version>3.3.1</version>
                 <configuration>
                     <tagNameFormat>v@{project.version}</tagNameFormat>
+                    <autoVersionSubmodules>true</autoVersionSubmodules>
                 </configuration>
             </plugin>
             <plugin>
@@ -68,75 +195,4 @@
             </plugin>
         </plugins>
     </build>
-
-    <modules>
-        <module>nbp</module>
-        <module>nbp-actions</module>
-        <module>nbp-actions-osx</module>
-        <module>nbp-core</module>
-        <module>util</module>
-        <module>assets-dictionaries</module>
-        <module>assets-graphics</module>
-        <module>core</module>
-        <module>swing</module>
-        <module>fx</module>
-        <module>swingfx</module>
-    </modules>
-
-    <dependencyManagement>
-        <dependencies>
-            <dependency>
-                <groupId>org.controlsfx</groupId>
-                <artifactId>controlsfx</artifactId>
-                <version>11.2.6</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-util</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-core</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-dictionaries</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-graphics</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-fx</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swing</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swingfx</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
-    <distributionManagement>
-        <repository>
-            <id>mapton</id>
-            <url>ftp://ftp.mapton.org</url>
-        </repository>
-    </distributionManagement>
-
-    <properties>
-        <netbeans.hint.license>apache20</netbeans.hint.license>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
 </project>

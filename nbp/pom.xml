@@ -4,7 +4,7 @@
     <parent>
         <groupId>se.trixon.almond</groupId>
         <artifactId>almond-parent</artifactId>
-        <version>25.0.0-SNAPSHOT</version>
+        <version>5.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -13,6 +13,18 @@
 
     <build>
         <plugins>
+            <!--            <plugin>
+                <groupId>org.apache.netbeans.utilities</groupId>
+                <artifactId>nbm-maven-plugin</artifactId>
+                <configuration>
+                    <publicPackages>
+                        <publicPackage>se.trixon.almond.util.icons.*</publicPackage>
+                        <publicPackage>se.trixon.almond.nbp.*</publicPackage>
+                        <publicPackage>se.trixon.almond.util.swing.*</publicPackage>
+                        <publicPackage>se.trixon.almond.swing.*</publicPackage>
+                    </publicPackages>
+                </configuration>
+            </plugin>-->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-antrun-plugin</artifactId>
@@ -83,18 +95,6 @@
 
         <!--Trixon-->
         <dependency>
-            <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-swingfx</artifactId>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.openjfx</groupId>
-                    <artifactId>*</artifactId>
-                </exclusion>
-            </exclusions>
-        </dependency>
-
-        <!--Other-->
-        <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>
         </dependency>
@@ -102,6 +102,31 @@
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
         </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>almond-assets-graphics</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>almond-swing</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>se.trixon.almond</groupId>
+                    <artifactId>almond-core</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>org.apache.commons</groupId>
+                    <artifactId>commons-lang3</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>almond-nbp-core</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!--Other-->
     </dependencies>
 
     <properties>
