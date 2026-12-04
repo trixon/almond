@@ -21,7 +21,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.paint.Color;
 import se.trixon.almond.util.GraphicsHelperFx;
-import se.trixon.almond.util.icons.material.MaterialIconAsset;
+import se.trixon.almond.assets.graphics.material.MaterialIconAsset;
 
 public class MaterialIcon {
 

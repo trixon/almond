@@ -24,7 +24,7 @@ import java.util.logging.Logger;
 import javax.imageio.ImageIO;
 import javax.swing.ImageIcon;
 import se.trixon.almond.util.GraphicsHelper;
-import se.trixon.almond.util.icons.material.MaterialIconAsset;
+import se.trixon.almond.assets.graphics.material.MaterialIconAsset;
 
 public class MaterialIcon {
 

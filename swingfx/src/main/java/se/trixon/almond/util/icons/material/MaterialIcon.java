@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util.icons.material;
 
+import se.trixon.almond.assets.graphics.material.MaterialIconAsset;
 import java.awt.Image;
 import java.awt.image.BufferedImage;
 import java.io.IOException;
