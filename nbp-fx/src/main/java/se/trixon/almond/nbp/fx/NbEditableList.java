@@ -16,8 +16,8 @@
 package se.trixon.almond.nbp.fx;
 
 import se.trixon.almond.nbp.dialogs.NbSimpleDialog;
-import se.trixon.almond.util.fx.control.editable_list.EditableList;
-import se.trixon.almond.util.fx.control.editable_list.EditableListItem;
+import se.trixon.almond.fx.control.editable_list.EditableList;
+import se.trixon.almond.fx.control.editable_list.EditableListItem;
 
 /**
  *

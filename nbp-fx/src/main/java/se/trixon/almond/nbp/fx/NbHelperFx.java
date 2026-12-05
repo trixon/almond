@@ -16,8 +16,8 @@
 package se.trixon.almond.nbp.fx;
 
 import se.trixon.almond.nbp.NbHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.fx.MaterialIcon;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

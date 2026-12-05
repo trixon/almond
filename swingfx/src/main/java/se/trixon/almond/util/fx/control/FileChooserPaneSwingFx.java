@@ -15,6 +15,7 @@
  */
 package se.trixon.almond.util.fx.control;
 
+import se.trixon.almond.fx.control.FileChooserPane;
 import java.awt.Component;
 import java.io.File;
 import javafx.scene.control.SelectionMode;
