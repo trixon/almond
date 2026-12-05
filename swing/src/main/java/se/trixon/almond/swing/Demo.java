@@ -37,8 +37,8 @@ public class Demo extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        localeComboBox1 = new se.trixon.almond.swing.LocaleComboBox();
-        gradientPanel1 = new se.trixon.almond.swing.GradientPanel();
+        localeComboBox1 = new se.trixon.almond.swing.component.LocaleComboBox();
+        gradientPanel1 = new se.trixon.almond.swing.component.GradientPanel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -111,7 +111,7 @@ public class Demo extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private se.trixon.almond.swing.GradientPanel gradientPanel1;
-    private se.trixon.almond.swing.LocaleComboBox localeComboBox1;
+    private se.trixon.almond.swing.component.GradientPanel gradientPanel1;
+    private se.trixon.almond.swing.component.LocaleComboBox localeComboBox1;
     // End of variables declaration//GEN-END:variables
 }

@@ -16,7 +16,7 @@
 package se.trixon.almond.fx.dialogs.cron;
 
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.fx.control.editable_list.DefaultEditableListItem;
+import se.trixon.almond.fx.component.editable_list.DefaultEditableListItem;
 
 /**
  *

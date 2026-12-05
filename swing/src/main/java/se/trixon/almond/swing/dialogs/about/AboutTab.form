@@ -65,12 +65,12 @@
             <Property name="text" type="java.lang.String" value="COPYRIGHT" noResource="true"/>
           </Properties>
         </Component>
-        <Component class="se.trixon.almond.swing.UriLabel" name="appUriLabel">
+        <Component class="se.trixon.almond.swing.component.UriLabel" name="appUriLabel">
           <Properties>
             <Property name="text" type="java.lang.String" value="&lt;html&gt;&lt;a href=&quot;&quot;&gt;WEBSITE&lt;/a&gt;" noResource="true"/>
           </Properties>
         </Component>
-        <Component class="se.trixon.almond.swing.UriLabel" name="licenseUriLabel">
+        <Component class="se.trixon.almond.swing.component.UriLabel" name="licenseUriLabel">
           <Properties>
             <Property name="text" type="java.lang.String" value="&lt;html&gt;&lt;a href=&quot;&quot;&gt;LICENSE&lt;/a&gt;&lt;/html&gt;" noResource="true"/>
           </Properties>

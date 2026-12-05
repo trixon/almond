@@ -20,7 +20,7 @@ import org.openide.NotifyDescriptor;
 import se.trixon.almond.nbp.NbHelper;
 import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.SystemInformation;
-import se.trixon.almond.swing.LogPanel;
+import se.trixon.almond.swing.component.LogPanel;
 import se.trixon.almond.swing.SwingHelper;
 
 /**

@@ -56,8 +56,8 @@ public class AboutTab extends javax.swing.JPanel {
         panel = new javax.swing.JPanel();
         descriptionLabel = new javax.swing.JLabel();
         copyrightLabel = new javax.swing.JLabel();
-        appUriLabel = new se.trixon.almond.swing.UriLabel();
-        licenseUriLabel = new se.trixon.almond.swing.UriLabel();
+        appUriLabel = new se.trixon.almond.swing.component.UriLabel();
+        licenseUriLabel = new se.trixon.almond.swing.component.UriLabel();
 
         setLayout(new java.awt.GridBagLayout());
 
@@ -106,10 +106,10 @@ public class AboutTab extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private se.trixon.almond.swing.UriLabel appUriLabel;
+    private se.trixon.almond.swing.component.UriLabel appUriLabel;
     private javax.swing.JLabel copyrightLabel;
     private javax.swing.JLabel descriptionLabel;
-    private se.trixon.almond.swing.UriLabel licenseUriLabel;
+    private se.trixon.almond.swing.component.UriLabel licenseUriLabel;
     private javax.swing.JPanel panel;
     // End of variables declaration//GEN-END:variables
 }

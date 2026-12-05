@@ -46,9 +46,9 @@
     </DimensionLayout>
   </Layout>
   <SubComponents>
-    <Component class="se.trixon.almond.swing.LocaleComboBox" name="localeComboBox1">
+    <Component class="se.trixon.almond.swing.component.LocaleComboBox" name="localeComboBox1">
     </Component>
-    <Container class="se.trixon.almond.swing.GradientPanel" name="gradientPanel1">
+    <Container class="se.trixon.almond.swing.component.GradientPanel" name="gradientPanel1">
 
       <Layout>
         <DimensionLayout dim="0">

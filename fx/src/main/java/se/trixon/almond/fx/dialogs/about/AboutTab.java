@@ -22,7 +22,7 @@ import javafx.scene.control.Tab;
 import javafx.scene.layout.VBox;
 import se.trixon.almond.core.AboutModel;
 import se.trixon.almond.assets.dictionaries.Dict;
-import se.trixon.almond.fx.UriLabel;
+import se.trixon.almond.fx.component.UriLabel;
 
 /**
  *
