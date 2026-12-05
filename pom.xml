@@ -24,6 +24,7 @@
     </scm>
 
     <modules>
+        <module>bom</module>
         <module>assets-dictionaries</module>
         <module>assets-graphics</module>
         <module>core</module>
