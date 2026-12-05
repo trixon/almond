@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package se.trixon.almond.util.fx;
+package se.trixon.almond.swingfx;
 
 import javafx.event.ActionEvent;
 import javax.swing.SwingUtilities;
