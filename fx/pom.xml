@@ -3,10 +3,10 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>se.trixon.almond</groupId>
-        <artifactId>almond-parent</artifactId>
+        <artifactId>parent</artifactId>
         <version>5.0.0-SNAPSHOT</version>
     </parent>
-    <artifactId>almond-fx</artifactId>
+    <artifactId>fx</artifactId>
     <packaging>jar</packaging>
 
     <properties>
@@ -32,12 +32,12 @@
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>almond-assets-graphics</artifactId>
+            <artifactId>assets-graphics</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>almond-core</artifactId>
+            <artifactId>core</artifactId>
         </dependency>
 
         <dependency>

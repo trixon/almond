@@ -8,7 +8,7 @@
     </parent>
 
     <groupId>se.trixon.almond</groupId>
-    <artifactId>almond-parent</artifactId>
+    <artifactId>parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
@@ -35,7 +35,6 @@
         <module>nbp-actions</module>
         <module>nbp-actions-osx</module>
         <module>nbp-fx</module>
-        <module>util</module>
     </modules>
 
     <properties>
@@ -52,62 +51,57 @@
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-util</artifactId>
+                <artifactId>core</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-core</artifactId>
+                <artifactId>assets-dictionaries</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-dictionaries</artifactId>
+                <artifactId>assets-graphics</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-assets-graphics</artifactId>
+                <artifactId>fx</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-fx</artifactId>
+                <artifactId>swing</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swing</artifactId>
+                <artifactId>swingfx</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-swingfx</artifactId>
+                <artifactId>nbp</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp</artifactId>
+                <artifactId>nbp-actions</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-actions</artifactId>
+                <artifactId>nbp-actions-osx</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-actions-osx</artifactId>
+                <artifactId>nbp-core</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
                 <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-core</artifactId>
-                <version>${project.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-nbp-fx</artifactId>
+                <artifactId>nbp-fx</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>

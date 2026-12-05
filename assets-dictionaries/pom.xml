@@ -3,10 +3,10 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>se.trixon.almond</groupId>
-        <artifactId>almond-parent</artifactId>
+        <artifactId>parent</artifactId>
         <version>5.0.0-SNAPSHOT</version>
     </parent>
-    <artifactId>almond-assets-dictionaries</artifactId>
+    <artifactId>assets-dictionaries</artifactId>
     <packaging>jar</packaging>
 
     <properties>

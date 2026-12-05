@@ -3,10 +3,10 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>se.trixon.almond</groupId>
-        <artifactId>almond-parent</artifactId>
+        <artifactId>parent</artifactId>
         <version>5.0.0-SNAPSHOT</version>
     </parent>
-    <artifactId>almond-swingfx</artifactId>
+    <artifactId>swingfx</artifactId>
     <packaging>jar</packaging>
 
     <properties>
@@ -23,12 +23,12 @@
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>almond-swing</artifactId>
+            <artifactId>swing</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>almond-fx</artifactId>
+            <artifactId>fx</artifactId>
             <version>${project.version}</version>
         </dependency>
     </dependencies>

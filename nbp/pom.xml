@@ -3,12 +3,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>se.trixon.almond</groupId>
-        <artifactId>almond-parent</artifactId>
+        <artifactId>parent</artifactId>
         <version>5.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>almond-nbp</artifactId>
+    <artifactId>nbp</artifactId>
     <packaging>jar</packaging>
 
     <build>
@@ -104,15 +104,15 @@
         </dependency>
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-assets-graphics</artifactId>
+            <artifactId>assets-graphics</artifactId>
         </dependency>
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-swing</artifactId>
+            <artifactId>swing</artifactId>
             <exclusions>
                 <exclusion>
                     <groupId>se.trixon.almond</groupId>
-                    <artifactId>almond-core</artifactId>
+                    <artifactId>core</artifactId>
                 </exclusion>
                 <exclusion>
                     <groupId>org.apache.commons</groupId>
@@ -122,7 +122,7 @@
         </dependency>
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-nbp-core</artifactId>
+            <artifactId>nbp-core</artifactId>
             <scope>provided</scope>
         </dependency>
 

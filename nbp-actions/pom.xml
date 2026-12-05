@@ -3,12 +3,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>se.trixon.almond</groupId>
-        <artifactId>almond-parent</artifactId>
+        <artifactId>parent</artifactId>
         <version>5.0.0-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>almond-nbp-actions</artifactId>
+    <artifactId>nbp-actions</artifactId>
     <packaging>nbm</packaging>
 
     <build>
