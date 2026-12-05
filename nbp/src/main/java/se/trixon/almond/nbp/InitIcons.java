@@ -15,7 +15,7 @@
  */
 package se.trixon.almond.nbp;
 
-import se.trixon.almond.util.icons.material.swing.MaterialIcon;
+import se.trixon.almond.swing.MaterialIcon;
 
 /**
  *

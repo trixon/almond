@@ -28,7 +28,7 @@ import org.openide.util.Exceptions;
 import org.openide.windows.Mode;
 import org.openide.windows.TopComponent;
 import org.openide.windows.WindowManager;
-import se.trixon.almond.util.swing.dialogs.SimpleDialog;
+import se.trixon.almond.swing.dialogs.SimpleDialog;
 
 /**
  *

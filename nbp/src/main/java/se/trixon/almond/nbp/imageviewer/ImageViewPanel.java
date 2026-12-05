@@ -37,8 +37,8 @@ import javax.swing.Timer;
 import org.openide.awt.DropDownButtonFactory;
 import org.openide.util.Exceptions;
 import se.trixon.almond.assets.dictionaries.Dict;
-import se.trixon.almond.util.icons.material.swing.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

@@ -17,8 +17,8 @@ package se.trixon.almond.nbp.dialogs;
 
 import org.openide.DialogDescriptor;
 import org.openide.NotificationLineSupport;
-import se.trixon.almond.util.swing.dialogs.cron.CronExprChangeListener;
-import se.trixon.almond.util.swing.dialogs.cron.CronPanel;
+import se.trixon.almond.swing.dialogs.cron.CronExprChangeListener;
+import se.trixon.almond.swing.dialogs.cron.CronPanel;
 
 /**
  *

@@ -25,7 +25,7 @@ import java.awt.Rectangle;
 import javax.swing.JComponent;
 import javax.swing.JPanel;
 import javax.swing.JScrollPane;
-import se.trixon.almond.util.Scaler;
+import se.trixon.almond.swing.Scaler;
 
 /**
  *

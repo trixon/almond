@@ -17,10 +17,10 @@ package se.trixon.almond.nbp.options;
 
 import java.util.ResourceBundle;
 import javax.swing.DefaultComboBoxModel;
-import se.trixon.almond.util.AlmondOptions;
+import se.trixon.almond.swing.AlmondOptions;
 import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.core.SystemHelper;
-import se.trixon.almond.util.swing.dialogs.LookAndFeelPanel;
+import se.trixon.almond.swing.dialogs.LookAndFeelPanel;
 
 final class IconPanel extends javax.swing.JPanel {
 

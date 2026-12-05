@@ -21,8 +21,8 @@ import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import se.trixon.almond.core.AboutModel;
 import se.trixon.almond.assets.dictionaries.Dict;
-import se.trixon.almond.util.swing.SwingHelper;
-import se.trixon.almond.util.swing.dialogs.about.AboutPanel;
+import se.trixon.almond.swing.SwingHelper;
+import se.trixon.almond.swing.dialogs.about.AboutPanel;
 
 /**
  *

@@ -31,7 +31,7 @@ import se.trixon.almond.core.AboutModel;
 import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.fx.FxHelper;
 import se.trixon.almond.fx.dialogs.about.AboutPane;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

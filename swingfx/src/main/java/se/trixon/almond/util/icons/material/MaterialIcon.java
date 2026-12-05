@@ -26,7 +26,7 @@ import javafx.scene.image.ImageView;
 import javax.imageio.ImageIO;
 import javax.swing.ImageIcon;
 import se.trixon.almond.swingfx.SwingFxHelper;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.swing.GraphicsHelper;
 
 @Deprecated(forRemoval = true)
 public class MaterialIcon {

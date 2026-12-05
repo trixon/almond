@@ -30,7 +30,7 @@ import se.trixon.almond.fx.FxHelper;
 import se.trixon.almond.fx.control.editable_list.EditableList;
 import se.trixon.almond.fx.dialogs.cron.CronItem;
 import se.trixon.almond.fx.dialogs.cron.CronPane;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *
