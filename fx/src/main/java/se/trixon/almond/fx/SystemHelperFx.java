@@ -16,8 +16,6 @@
 package se.trixon.almond.fx;
 
 import se.trixon.almond.core.SystemHelper;
-import java.awt.image.BufferedImage;
-import javafx.embed.swing.SwingFXUtils;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.Clipboard;
@@ -28,10 +26,6 @@ import javafx.scene.input.ClipboardContent;
  * @author Patrik Karlström
  */
 public class SystemHelperFx extends SystemHelper {
-
-    public static boolean copyToClipboard(BufferedImage bufferedImage) {
-        return copyToClipboard(SwingFXUtils.toFXImage(bufferedImage, null));
-    }
 
     public static boolean copyToClipboard(Image image) {
         ClipboardContent clipboardContent = new ClipboardContent();

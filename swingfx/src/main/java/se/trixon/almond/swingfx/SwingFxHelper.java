@@ -15,8 +15,11 @@
  */
 package se.trixon.almond.swingfx;
 
+import java.awt.image.BufferedImage;
+import javafx.embed.swing.SwingFXUtils;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_3;
 import static se.trixon.almond.core.AlmondConstants.FORMAT_HEX_4;
+import se.trixon.almond.fx.SystemHelperFx;
 
 /**
  *
@@ -98,6 +101,10 @@ public class SwingFxHelper {
                 color.getBlue(),
                 color.getAlpha()
         );
+    }
+
+    public static boolean copyToClipboard(BufferedImage bufferedImage) {
+        return SystemHelperFx.copyToClipboard(SwingFXUtils.toFXImage(bufferedImage, null));
     }
 
 }
