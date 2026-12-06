@@ -26,8 +26,13 @@ import java.awt.Insets;
 import java.awt.Robot;
 import java.awt.Toolkit;
 import java.awt.Window;
+import java.awt.datatransfer.DataFlavor;
 import java.awt.datatransfer.StringSelection;
+import java.awt.datatransfer.Transferable;
+import java.awt.datatransfer.UnsupportedFlavorException;
 import java.awt.event.InputEvent;
+import java.awt.image.BufferedImage;
+import java.io.IOException;
 import java.util.Arrays;
 import java.util.Enumeration;
 import java.util.logging.Level;
@@ -118,6 +123,35 @@ public class SwingHelper {
 
     public static void copyToClipboard(String string) {
         Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new StringSelection(string), null);
+    }
+
+    public static boolean copyToClipboard(BufferedImage bufferedImage) {
+        if (bufferedImage == null) {
+            return false;
+        }
+
+        var imageTransferable = new Transferable() {
+            @Override
+            public DataFlavor[] getTransferDataFlavors() {
+                return new DataFlavor[]{DataFlavor.imageFlavor};
+            }
+
+            @Override
+            public boolean isDataFlavorSupported(DataFlavor flavor) {
+                return DataFlavor.imageFlavor.equals(flavor);
+            }
+
+            @Override
+            public Object getTransferData(DataFlavor flavor) throws UnsupportedFlavorException, IOException {
+                if (!isDataFlavorSupported(flavor)) {
+                    throw new UnsupportedFlavorException(flavor);
+                }
+                return bufferedImage;
+            }
+        };
+
+        Toolkit.getDefaultToolkit().getSystemClipboard().setContents(imageTransferable, null);
+        return true;
     }
 
     public static void enableComponents(Container container, boolean enable, Component... excludedComponents) {
