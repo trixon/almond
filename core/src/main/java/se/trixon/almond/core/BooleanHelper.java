@@ -17,7 +17,6 @@ package se.trixon.almond.core;
 
 import java.util.Locale;
 import java.util.ResourceBundle;
-import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *
@@ -25,7 +24,7 @@ import se.trixon.almond.assets.dictionaries.Dict;
  */
 public class BooleanHelper {
 
-    private static final ResourceBundle sBundle = ResourceBundle.getBundle(SystemHelper.getPackageAsPath(Dict.class) + "BooleanBundle", Locale.getDefault());
+    private static final ResourceBundle sBundle = ResourceBundle.getBundle(SystemHelper.getPackageAsPath(BooleanHelper.class) + "BooleanBundle", Locale.getDefault());
 
     public static String asCheckBox(boolean value) {
         return asCheckBox(value, "☑", "☐");
